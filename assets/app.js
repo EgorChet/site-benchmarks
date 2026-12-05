@@ -14,7 +14,7 @@
   $('#lead').textContent = D.lead
   $('#method').textContent = D.method
   // top nav
-  $('#nav').innerHTML = D.sites.map((s) => `<a href="#${s.id}">${s.name}</a>`).join('')
+  $('#nav').innerHTML = D.sites.map((s) => `<a href="#${s.id}">${s.name}</a>`).join('') + (D.solo?.length ? '<a href="#solo">Без сравнения</a>' : '')
 
   const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length
   function kpis() {
@@ -61,9 +61,19 @@
         <div class="panel"><h3>Что стало</h3><ul class="list good">${s.gains.map((i) => `<li><i>✓</i><div>${i.t}${i.e ? `<span>${i.e}</span>` : ''}</div></li>`).join('')}</ul></div>
       </div></div></section>`
   }
+  function soloHTML(s) {
+    const g = s.scores[dev]
+    return `<div class="panel solo"><div class="sh"><div class="t"><small>${s.domain}</small><h2>${s.name}</h2><p>${s.descr}</p></div><div class="links"><a class="btn new" href="${s.newUrl}" target="_blank" rel="noopener">Новая версия ↗</a></div></div>
+      <p class="note">${s.note}</p>
+      <div class="grid2"><div><img class="soloshot ${dev}" src="${shot(s, 'new', dev)}" alt="Новая версия ${s.name}" loading="lazy"><div class="cmpfoot"><small>Первый экран при загрузке.</small><button class="mbtn" data-solo="${s.id}">Страница целиком</button></div></div>
+        <div><h3>Lighthouse · ${dev === 'mobile' ? 'телефон' : 'компьютер'}</h3><div class="gauges">${CATS.map(([k, n]) => `<div class="g">${gauge(g[k])}<div class="lb">${n}</div></div>`).join('')}</div>
+          <table class="m"><tr><th></th><th>Новая</th></tr>${['fcp', 'lcp', 'tbt', 'cls', 'bytes', 'reqs'].map((k) => `<tr><td>${FM[k][0]}<small>${FM[k][1]}</small></td><td class="n">${FM[k][2](s.metrics[dev][k])}</td></tr>`).join('')}</table></div></div>
+      <ul class="list good">${s.gains.map((i) => `<li><i>✓</i><div>${i.t}${i.e ? `<span>${i.e}</span>` : ''}</div></li>`).join('')}</ul></div>`
+  }
   function render() {
     kpis()
-    $('#sites').innerHTML = D.sites.map(siteHTML).join('')
+    $('#sites').innerHTML = D.sites.map(siteHTML).join('') + (D.solo?.length ? `<section class="site" id="solo"><div class="wrap"><h2 class="solo-h">Пока сравнивать не с чем</h2><p class="solo-p">Для этих сайтов старой версии сейчас нет в открытом доступе, поэтому показана только новая.</p>${D.solo.map(soloHTML).join('')}</div></section>` : '')
+    document.querySelectorAll('[data-solo]').forEach((b) => (b.onclick = () => openSolo(b.dataset.solo)))
     document.querySelectorAll('.cmp').forEach(initCmp)
     document.querySelectorAll('[data-full]').forEach((b) => (b.onclick = () => openFull(b.dataset.full)))
     document.querySelectorAll('.ovbar i').forEach((i) => { const w = i.style.width; i.style.width = 0; requestAnimationFrame(() => requestAnimationFrame(() => (i.style.width = w))) })
@@ -82,6 +92,12 @@
     const s = D.sites.find((x) => x.id === id)
     $('#mtitle').textContent = `${s.name} · ${dev === 'mobile' ? 'телефон' : 'компьютер'} · слева было, справа стало`
     $('#msc').innerHTML = `<div class="col"><img src="${shot(s, 'old', dev, 'full')}" alt=""></div><div class="col"><img src="${shot(s, 'new', dev, 'full')}" alt=""></div>`
+    $('#modal').classList.add('on'); document.body.style.overflow = 'hidden'
+  }
+  function openSolo(id) {
+    const s = D.solo.find((x) => x.id === id)
+    $('#mtitle').textContent = `${s.name} · ${dev === 'mobile' ? 'телефон' : 'компьютер'} · новая версия`
+    $('#msc').innerHTML = `<div class="col"><img src="${shot(s, 'new', dev, 'full')}" alt=""></div>`
     $('#modal').classList.add('on'); document.body.style.overflow = 'hidden'
   }
   $('#mclose').onclick = () => { $('#modal').classList.remove('on'); document.body.style.overflow = '' }
