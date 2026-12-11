@@ -1,0 +1,422 @@
+[
+  {
+    "url": "https://egorchet.github.io/v-seafood/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:19:56.868Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1049.808,
+      "lcp": 1049.808,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1766.8441557797205,
+      "bytes": 1775758,
+      "reqs": 51
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/v-seafood/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:05.243Z",
+    "scores": {
+      "performance": 97,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 923.3155,
+      "lcp": 923.3155,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1141.8414141320347,
+      "bytes": 5161357,
+      "reqs": 52
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/tdkamchatka/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:13.992Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1075.901,
+      "lcp": 1075.901,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1591.0593534805814,
+      "bytes": 817342,
+      "reqs": 35
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/tdkamchatka/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:22.089Z",
+    "scores": {
+      "performance": 86,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 912.062,
+      "lcp": 2412.062,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1149.5270000172318,
+      "bytes": 700976,
+      "reqs": 35
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/fitnes-tochka/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:32.057Z",
+    "scores": {
+      "performance": 98,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1066.509,
+      "lcp": 1066.509,
+      "tbt": 0.5,
+      "cls": 0,
+      "si": 4151.846126213241,
+      "bytes": 1401066,
+      "reqs": 39
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/fitnes-tochka/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:42.683Z",
+    "scores": {
+      "performance": 87,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1078.1689999999999,
+      "lcp": 1078.1689999999999,
+      "tbt": 0,
+      "cls": 0,
+      "si": 4644.842552590484,
+      "bytes": 5305882,
+      "reqs": 40
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/redgold/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:51.491Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 97,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1035.2705,
+      "lcp": 1335.2705,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1317.8676159309864,
+      "bytes": 904644,
+      "reqs": 16
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/redgold/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:20:59.794Z",
+    "scores": {
+      "performance": 90,
+      "accessibility": 97,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 922.455,
+      "lcp": 1972.455,
+      "tbt": 0,
+      "cls": 0,
+      "si": 922.455,
+      "bytes": 652745,
+      "reqs": 20
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/lab-tk/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:21:08.616Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 1040.2350000000001,
+      "lcp": 1040.2350000000001,
+      "tbt": 0,
+      "cls": 0,
+      "si": 1363.330358180469,
+      "bytes": 543659,
+      "reqs": 33
+    }
+  },
+  {
+    "url": "https://egorchet.github.io/lab-tk/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:21:16.643Z",
+    "scores": {
+      "performance": 94,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 942.808,
+      "lcp": 1407.808,
+      "tbt": 0,
+      "cls": 0.0005939468231036395,
+      "si": 1037.8020981322068,
+      "bytes": 543579,
+      "reqs": 33
+    }
+  },
+  {
+    "url": "https://v-seafood.ru/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:21:32.957Z",
+    "scores": {
+      "performance": 55,
+      "accessibility": 92,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 10944.759,
+      "lcp": 28056.252999999997,
+      "tbt": 34,
+      "cls": 0,
+      "si": 14197.588506094904,
+      "bytes": 19926014,
+      "reqs": 108
+    }
+  },
+  {
+    "url": "https://v-seafood.ru/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:21:46.888Z",
+    "scores": {
+      "performance": 55,
+      "accessibility": 92,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 10905.710999999996,
+      "lcp": 27049.051,
+      "tbt": 0,
+      "cls": 0.00009107610614949071,
+      "si": 10905.710999999996,
+      "bytes": 19861731,
+      "reqs": 92
+    }
+  },
+  {
+    "url": "https://tdkamchatka.ru/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:21:57.275Z",
+    "scores": {
+      "performance": 87,
+      "accessibility": 89,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 2464.59044,
+      "lcp": 3537.5049799999997,
+      "tbt": 0,
+      "cls": 0.01490577559453368,
+      "si": 3260.390417854156,
+      "bytes": 1166857,
+      "reqs": 51
+    }
+  },
+  {
+    "url": "https://tdkamchatka.ru/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:22:06.989Z",
+    "scores": {
+      "performance": 60,
+      "accessibility": 82,
+      "best-practices": 100,
+      "seo": 92
+    },
+    "metrics": {
+      "fcp": 2469.86836,
+      "lcp": 5456.05814,
+      "tbt": 0,
+      "cls": 0,
+      "si": 3223.8985689603473,
+      "bytes": 986015,
+      "reqs": 53
+    }
+  },
+  {
+    "url": "https://fitnes-tochka.ru/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:22:29.540Z",
+    "scores": {
+      "performance": 59,
+      "accessibility": 81,
+      "best-practices": 73,
+      "seo": 85
+    },
+    "metrics": {
+      "fcp": 3281.928500000001,
+      "lcp": 43357.7485,
+      "tbt": 1,
+      "cls": 0.021226758809019503,
+      "si": 15420.21423821608,
+      "bytes": 21481541,
+      "reqs": 242
+    }
+  },
+  {
+    "url": "https://fitnes-tochka.ru/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:22:47.073Z",
+    "scores": {
+      "performance": 56,
+      "accessibility": 81,
+      "best-practices": 73,
+      "seo": 85
+    },
+    "metrics": {
+      "fcp": 3069.8045,
+      "lcp": 44526.720500000025,
+      "tbt": 0,
+      "cls": 0.007029170825672008,
+      "si": 10476.976895271502,
+      "bytes": 21980008,
+      "reqs": 216
+    }
+  },
+  {
+    "url": "https://redgold.ru/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:22:59.633Z",
+    "scores": {
+      "performance": 69,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 3292.180499999999,
+      "lcp": 5174.6134999999995,
+      "tbt": 0,
+      "cls": 0.01472188921484242,
+      "si": 6578.317557057531,
+      "bytes": 11494290,
+      "reqs": 146
+    }
+  },
+  {
+    "url": "https://redgold.ru/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:23:12.330Z",
+    "scores": {
+      "performance": 55,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 3383.5879999999997,
+      "lcp": 12036.069000000001,
+      "tbt": 0,
+      "cls": 0.002588455476753349,
+      "si": 6275.148475119722,
+      "bytes": 10101512,
+      "reqs": 145
+    }
+  },
+  {
+    "url": "https://lab-tk.ru/",
+    "strategy": "mobile",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:23:24.514Z",
+    "scores": {
+      "performance": 67,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 3320.3665,
+      "lcp": 5756.846500000001,
+      "tbt": 2.5,
+      "cls": 0,
+      "si": 6516.128864256989,
+      "bytes": 2278788,
+      "reqs": 118
+    }
+  },
+  {
+    "url": "https://lab-tk.ru/",
+    "strategy": "desktop",
+    "source": "lighthouse-local (PSI API daily quota exhausted)",
+    "fetchedAt": "2026-12-11T16:23:35.590Z",
+    "scores": {
+      "performance": 57,
+      "accessibility": 89,
+      "best-practices": 77,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": 3309.2705000000005,
+      "lcp": 5739.846500000001,
+      "tbt": 2,
+      "cls": 0.00006983159676619092,
+      "si": 4814.581593837733,
+      "bytes": 2307284,
+      "reqs": 110
+    }
+  }
+]

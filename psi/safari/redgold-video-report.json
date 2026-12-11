@@ -1,0 +1,38 @@
+{
+  "mobile": {
+    "video": {
+      "found": true,
+      "paused": false,
+      "muted": true,
+      "readyState": 4,
+      "currentTime": 3.1674024159781324,
+      "videoWidth": 640,
+      "videoHeight": 360,
+      "src": "https://egorchet.github.io/redgold/video/hero-m.mp4"
+    },
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false
+    },
+    "consoleErrors": []
+  },
+  "desktop": {
+    "video": {
+      "found": true,
+      "paused": false,
+      "muted": true,
+      "readyState": 4,
+      "currentTime": 4.002443791318293,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "src": "https://egorchet.github.io/redgold/video/hero.mp4"
+    },
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false
+    },
+    "consoleErrors": []
+  }
+}

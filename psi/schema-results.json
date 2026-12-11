@@ -1,0 +1,55 @@
+[
+  {
+    "id": "v-seafood",
+    "url": "https://egorchet.github.io/v-seafood/",
+    "types": ["Organization"],
+    "totalNumErrors": 0,
+    "totalNumWarnings": 0,
+    "issues": [],
+    "note": "validator.schema.org: без ошибок и предупреждений"
+  },
+  {
+    "id": "tdkamchatka",
+    "url": "https://egorchet.github.io/tdkamchatka/",
+    "types": ["Organization", "WebSite"],
+    "totalNumErrors": 0,
+    "totalNumWarnings": 0,
+    "issues": [],
+    "note": "validator.schema.org: без ошибок и предупреждений"
+  },
+  {
+    "id": "fitnes-tochka",
+    "url": "https://egorchet.github.io/fitnes-tochka/",
+    "types": ["HealthClub", "SportsActivityLocation"],
+    "totalNumErrors": 0,
+    "totalNumWarnings": 0,
+    "issues": [],
+    "note": "validator.schema.org: без ошибок и предупреждений"
+  },
+  {
+    "id": "redgold",
+    "url": "https://egorchet.github.io/redgold/",
+    "types": ["WebSite", "Organization"],
+    "totalNumErrors": 0,
+    "totalNumWarnings": 0,
+    "issues": [],
+    "note": "validator.schema.org: без ошибок и предупреждений"
+  },
+  {
+    "id": "lab-tk",
+    "url": "https://egorchet.github.io/lab-tk/",
+    "types": ["Organization", "WebSite"],
+    "totalNumErrors": 0,
+    "totalNumWarnings": 1,
+    "issues": [
+      {
+        "severity": "warning",
+        "errorType": "UNKNOWN_FIELD",
+        "field": "openingHours",
+        "on": "Organization",
+        "detail": "У Organization поле openingHours не в ожидаемой форме; для часов работы обычно LocalBusiness + openingHoursSpecification."
+      }
+    ],
+    "note": "validator.schema.org: 1 предупреждение (UNKNOWN_FIELD openingHours на Organization)"
+  }
+]
