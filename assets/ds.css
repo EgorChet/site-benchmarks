@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Design system — общий слой (одинаковый файл во всех сайтах)
+   Подключается ПОСЛЕ main.css. Содержит только то, что должно быть
+   одинаково везде: доступность, зоны нажатия, формы на мобильных,
+   фокус, уменьшение анимаций. Значения берёт из tokens.css.
+   ========================================================================== */
+
+/* Фокус с клавиатуры — заметный и единый */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 3px;
+  border-radius: var(--r-sm);
+}
+
+/* Поля ввода: 16px и выше, иначе iOS Safari приближает страницу при фокусе */
+input:not([type='checkbox']):not([type='radio']), select, textarea {
+  font-size: max(16px, 1rem);
+}
+
+/* Минимальный размер текста в интерфейсе — 12px */
+:where(small, figcaption) { font-size: max(var(--fs-2xs), 0.75em); }
+
+/* Сенсорные экраны: зоны нажатия не меньше 44px */
+@media (pointer: coarse) {
+  :where(.btn, button, [role='button'], summary) { min-height: var(--tap); }
+  /* контактные ссылки (телефон/e-mail) в основном контенте */
+  main a[href^='tel:']:not(.btn), main a[href^='mailto:']:not(.btn) { display: inline-block; padding-block: 0.5rem; }
+  :where(input[type='checkbox'], input[type='radio']) { width: 22px; height: 22px; }
+  /* увеличиваем область нажатия чекбокса за счёт подписи */
+  :where(label:has(> input[type='checkbox']), label:has(> input[type='radio'])) { min-height: var(--tap); }
+}
+
+/* Не прячем фокус и не дёргаем тех, кто отключил анимации */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+/* Безопасные зоны (чёлка / жестовая панель) для залипающих нижних панелей */
+:where(.float-cta, .sticky-bar) { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }

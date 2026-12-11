@@ -3,45 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Сайты Егора: смотреть и сравнивать</title>
-<meta name="description" content="Сравнение старых и новых версий пяти сайтов: Lighthouse, Core Web Vitals, вес страниц, SEO и доступность, мобильная и десктопная версии.">
+<title>Сайты Егора: итоги, сравнение и дизайн-системы</title>
+<meta name="description" content="Пять сайтов, один стандарт: сравнение «было → стало» по Lighthouse, просмотр сайтов прямо на странице и открытые файлы дизайн-систем (токены, CSS, DTCG, документация).">
 <meta name="theme-color" content="#0a0c10">
 <link rel="canonical" href="https://egorchet.github.io/site-benchmarks/">
-<meta property="og:title" content="Сайты Егора: смотреть и сравнивать">
-<meta property="og:description" content="Пять сайтов в одном месте: просмотр и сравнение «было → стало» по Lighthouse.">
+<meta property="og:title" content="Сайты Егора: итоги, сравнение и дизайн-системы">
+<meta property="og:description" content="Пять сайтов в одном месте: «было → стало», живой просмотр и открытые дизайн-системы.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://egorchet.github.io/site-benchmarks/shots/redgold-new-desktop-fold.webp">
 <meta name="robots" content="noindex,nofollow">
 <link rel="preload" href="assets/fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/ds.css">
 </head>
 <body>
-<div class="bar"><div class="wrap">
-  <b>До / После</b>
-  <nav id="nav"></nav>
-</div></div>
-<div class="devfloat" id="dev" role="group" aria-label="Устройство">
-  <button type="button" data-d="mobile" class="on">Телефон</button>
-  <button type="button" data-d="desktop">Компьютер</button>
-</div>
-<header class="hero"><div class="wrap">
-  <h1>Пять сайтов.<br><em>Все здесь.</em></h1>
-  <p id="lead"></p>
-  <div class="kpis" id="kpis"></div>
-  <div class="ov" id="ov"></div>
+<a class="skip" href="#main">К содержимому</a>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Сайты Егора, наверх"><i></i>Сайты Егора</a>
+  <nav id="nav" aria-label="Разделы"></nav>
+  <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </div></header>
-<section class="viewer" id="viewer"><div class="wrap">
-  <h2 class="vh">Все сайты в одном месте</h2>
-  <p class="vp">Выберите сайт — он откроется прямо здесь, как на телефоне или на компьютере. Можно листать, кликать по меню и переходить по страницам, никуда не уходя.</p>
-  <div class="vtabs" id="vtabs"></div>
+<nav class="menu" id="menu" aria-label="Разделы (меню)"></nav>
+<div class="devfloat" id="dev" role="group" aria-label="Устройство">
+  <button type="button" data-d="mobile" class="on" aria-pressed="true">Телефон</button>
+  <button type="button" data-d="desktop" aria-pressed="false">Компьютер</button>
+</div>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+  <span class="eyebrow">Итоги работы</span>
+  <h1>Пять сайтов.<br><em>Один стандарт.</em></h1>
+  <p class="lead" id="lead"></p>
+  <div class="cta"><a class="btn pri" href="#viewer">Смотреть сайты</a><a class="btn" href="#designsystems">Дизайн-системы</a></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="phones" id="phones" aria-label="Новые версии сайтов на телефоне"></div>
+  <div class="ovh">Главный элемент страницы (LCP), чем короче, тем лучше</div>
+  <div class="ov" id="ov"></div>
+</div></section>
+
+<section class="sec alt" id="work"><div class="wrap">
+  <div class="sec-h"><span class="eyebrow">Что сделано</span><h2>Шесть направлений работы</h2><p>Каждая цифра ниже считается из замеров и файлов в этом репозитории, а не придумана.</p></div>
+  <div class="work" id="workgrid"></div>
+</div></section>
+
+<section class="sec" id="viewer"><div class="wrap">
+  <div class="sec-h"><span class="eyebrow">Живой просмотр</span><h2>Все сайты в одном месте</h2><p>Выберите сайт — он откроется прямо здесь, как на телефоне или на компьютере. Листайте, нажимайте на меню и переходите по страницам, никуда не уходя.</p></div>
+  <div class="vtabs" id="vtabs" role="tablist" aria-label="Сайты"></div>
   <div class="vbox"><div class="vmeta" id="vmeta"></div><div class="vstage" id="vstage"></div></div>
 </div></section>
-<main id="sites"></main>
+
+<div id="sitewrap">
+<div class="sitebar" id="sitebar"><div class="wrap"><div class="vtabs" id="stabs" aria-label="Перейти к сайту"></div></div></div>
+<div id="sites"></div>
+</div>
+
+<section class="sec alt" id="designsystems"><div class="wrap">
+  <div class="sec-h"><span class="eyebrow">Дизайн-системы</span><h2>У каждого сайта свой голос. У всех — один словарь</h2><p>Имена токенов, шкала размеров и правила доступности общие. Значения — свои: цвет, шрифт, форма кнопки. Откройте любую систему: палитра, типографика, компоненты и файлы для скачивания.</p></div>
+  <div class="dsgrid" id="dsgrid"></div>
+  <div class="layers" id="layers"></div>
+  <h3 class="mxh">Сравнение токенов</h3>
+  <div class="mxw" id="mxw" tabindex="0" role="region" aria-label="Таблица сравнения токенов"></div>
+  <p class="help" style="margin-top:12px;color:var(--c-text-muted);font-size:var(--fs-sm)">Зелёным отмечены значения, одинаковые у всех шести систем: это общий слой стандарта.</p>
+</div></section>
+
+<section class="sec" id="method"><div class="wrap">
+  <div class="sec-h"><span class="eyebrow">Как мерили</span><h2>Метод и ограничения</h2></div>
+  <p id="methodtext" style="color:var(--c-text-muted);max-width:78ch"></p>
+  <ul class="limits" id="limits"></ul>
+</div></section>
+</main>
 <footer class="foot"><div class="wrap">
-  <b>Как мерили</b>
-  <p id="method"></p>
+  <b>Сайты Егора</b>
+  <p id="stamp"></p>
+  <div class="fl" id="flinks"></div>
 </div></footer>
-<div class="modal" id="modal"><header><span id="mtitle"></span><button id="mclose">Закрыть</button></header><div class="sc" id="msc"></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Страница целиком"><header><span id="mtitle"></span><button id="mclose" type="button">Закрыть</button></header><div class="sc" id="msc"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="assets/app.js"></script>
 </body>
 </html>

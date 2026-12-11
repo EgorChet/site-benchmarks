@@ -1,0 +1,3417 @@
+{
+ "sites": [
+  {
+   "id": "v-seafood",
+   "name": "Виктория",
+   "repo": "v-seafood",
+   "url": "https://egorchet.github.io/v-seafood/",
+   "stack": "Vue 3 + vite-ssg",
+   "theme": "Тёмный сайт с светлыми («бумажными») секциями. Тёмные поверхности — по умолчанию, светлые — инверсная тема `--c-inv-*` (класс `.section--soft`).",
+   "brand": "Акцент — тёплый оранжевый `--c-brand`. Для заливки кнопок и плашек с белым текстом используется более глубокий `--c-brand-strong` (иначе контраст 3.1:1). В тексте на светлом фоне — `--c-brand-ink`.",
+   "buttons": [
+    [
+     ".btn",
+     "основная (заливка `--c-brand-strong`, белый текст)"
+    ],
+    [
+     ".btn--ghost",
+     "контурная на тёмном"
+    ],
+    [
+     ".btn--dark",
+     "тёмная заливка на светлом"
+    ],
+    [
+     ".btn--sm",
+     "компактная; зона нажатия всё равно 44px на тач-устройствах"
+    ]
+   ],
+   "comps": [
+    [
+     ".float-cta",
+     "плавающая кнопка на мобильных; скрывается над формами, CTA-блоками и футером"
+    ],
+    [
+     ".lead",
+     "форма заявки (inputs ≥16px, чекбокс согласия в `label`)"
+    ],
+    [
+     ".section--soft",
+     "светлая секция (инверсная тема)"
+    ],
+    [
+     ".site-footer",
+     "футер; ссылки с зоной нажатия ≥44px"
+    ],
+    [
+     ".vs-brand / .pc",
+     "карточки брендов и товаров"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Manrope Variable",
+     "role": "Основной + заголовки",
+     "stack": "'Manrope Variable', Manrope, system-ui, sans-serif",
+     "token": "font-body",
+     "files": "manrope"
+    },
+    {
+     "family": "Source Serif 4 Variable",
+     "role": "Акцентный (с засечками)",
+     "stack": "'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif",
+     "token": "font-serif",
+     "files": "source-serif-4"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#0c0e12",
+     "resolved": "#0c0e12",
+     "hex": "#0c0e12",
+     "desc": "основной тёмный фон",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#141820",
+     "resolved": "#141820",
+     "hex": "#141820",
+     "desc": "чередующийся тёмный фон",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#161b24",
+     "resolved": "#161b24",
+     "hex": "#161b24",
+     "desc": "карточки на тёмном",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "var(--c-text)",
+     "resolved": "#f4f1ea",
+     "hex": "#f4f1ea",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#eceef2",
+     "resolved": "#eceef2",
+     "hex": "#eceef2",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#2b313a",
+     "resolved": "#2b313a",
+     "hex": "#2b313a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#485666",
+     "resolved": "#485666",
+     "hex": "#485666",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-text",
+     "value": "#f4f1ea",
+     "resolved": "#f4f1ea",
+     "hex": "#f4f1ea",
+     "desc": "текст на тёмном",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "rgba(244, 241, 234, 0.72)",
+     "resolved": "rgba(244, 241, 234, 0.72)",
+     "hex": "#f4f1eab8",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "rgba(244, 241, 234, 0.5)",
+     "resolved": "rgba(244, 241, 234, 0.5)",
+     "hex": "#f4f1ea80",
+     "desc": "≥4.5:1 на --c-bg",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "rgba(255, 255, 255, 0.1)",
+     "resolved": "rgba(255, 255, 255, 0.1)",
+     "hex": "#ffffff1a",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(43, 49, 58, 0.12)",
+     "resolved": "rgba(43, 49, 58, 0.12)",
+     "hex": "#2b313a1f",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#ee6a2a",
+     "resolved": "#ee6a2a",
+     "hex": "#ee6a2a",
+     "desc": "акцент: текст/иконки на тёмном, декор",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#f27e3f",
+     "resolved": "#f27e3f",
+     "hex": "#f27e3f",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#c94c10",
+     "resolved": "#c94c10",
+     "hex": "#c94c10",
+     "desc": "фон кнопок и плашек: белый текст ≥4.5:1",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#ad400b",
+     "resolved": "#ad400b",
+     "hex": "#ad400b",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#b8440b",
+     "resolved": "#b8440b",
+     "hex": "#b8440b",
+     "desc": "бренд-цвет текста на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#ffb48f",
+     "resolved": "#ffb48f",
+     "hex": "#ffb48f",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#ff8a7a",
+     "resolved": "#ff8a7a",
+     "hex": "#ff8a7a",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#f4f1ea",
+     "bgHex": "#0c0e12",
+     "ratio": 17.12,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand",
+     "bg": "c-bg",
+     "fgHex": "#ee6a2a",
+     "bgHex": "#0c0e12",
+     "ratio": 6.19,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#ffffff",
+     "bgHex": "#c94c10",
+     "ratio": 4.64,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-text",
+     "bg": "c-inv-bg",
+     "fgHex": "#2b313a",
+     "bgHex": "#eceef2",
+     "ratio": 11.28,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-muted",
+     "bg": "c-inv-bg",
+     "fgHex": "#485666",
+     "bgHex": "#eceef2",
+     "ratio": 6.46,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand-ink",
+     "bg": "c-inv-bg",
+     "fgHex": "#b8440b",
+     "bgHex": "#eceef2",
+     "ratio": 4.67,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem)",
+     "resolved": "clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(2rem, 1.3rem + 3vw, 3.5rem)",
+     "resolved": "clamp(2rem, 1.3rem + 3vw, 3.5rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1.15",
+     "resolved": "1.15",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "clamp(3.5rem, 8vw, 7rem)",
+     "resolved": "clamp(3.5rem, 8vw, 7rem)",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "12px",
+     "resolved": "12px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "18px",
+     "resolved": "18px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "28px",
+     "resolved": "28px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(0, 0, 0, 0.18)",
+     "resolved": "0 2px 8px rgba(0, 0, 0, 0.18)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 14px 34px -14px rgba(0, 0, 0, 0.45)",
+     "resolved": "0 14px 34px -14px rgba(0, 0, 0, 0.45)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 30px 60px -24px rgba(0, 0, 0, 0.6)",
+     "resolved": "0 30px 60px -24px rgba(0, 0, 0, 0.6)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1180px",
+     "resolved": "1180px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "clamp(1rem, 4vw, 2rem)",
+     "resolved": "clamp(1rem, 4vw, 2rem)",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "88px",
+     "resolved": "88px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/v-seafood/tokens.css",
+    "ds": "ds/v-seafood/ds.css",
+    "md": "ds/v-seafood/DESIGN-SYSTEM.md",
+    "json": "ds/v-seafood/tokens.json",
+    "scope": "ds/v-seafood/scope.css"
+   },
+   "counts": {
+    "colors": 20,
+    "tokens": 64
+   }
+  },
+  {
+   "id": "tdkamchatka",
+   "name": "ТД Камчатка",
+   "repo": "tdkamchatka",
+   "url": "https://egorchet.github.io/tdkamchatka/",
+   "stack": "Vue 3 + vite-ssg",
+   "theme": "Светлый сайт с тёмно-синими («морскими») героем, шапкой и секциями. Тёмная тема — инверсная `--c-inv-*`.",
+   "brand": "Акцент — коралловый `--c-brand` (декор). Кнопки с белым текстом заливаются `--c-brand-strong` (иначе 2.8:1). Вторичный цвет `--c-secondary` («море») — ссылки и метки.",
+   "buttons": [
+    [
+     ".btn",
+     "основная (коралловая `--c-brand-strong`)"
+    ],
+    [
+     ".btn--ghost",
+     "контурная на тёмном"
+    ],
+    [
+     ".btn--dark",
+     "тёмно-синяя заливка"
+    ],
+    [
+     ".btn--ghost-dark",
+     "контурная на светлом"
+    ],
+    [
+     ".btn--sm",
+     "компактная (карточки товаров)"
+    ]
+   ],
+   "comps": [
+    [
+     ".pcard",
+     "карточка товара: фото 1:1, метка производителя, спецификация, кнопка «Заказать»"
+    ],
+    [
+     ".gtile",
+     "плитка категории"
+    ],
+    [
+     ".float-cta",
+     "плавающая кнопка «Получить прайс-лист» на мобильных; скрывается над формой и футером"
+    ],
+    [
+     ".crumbs",
+     "хлебные крошки; ссылки с зоной нажатия ≥44px"
+    ],
+    [
+     ".lead",
+     "форма заявки"
+    ],
+    [
+     ".site-footer",
+     "футер"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Manrope Variable",
+     "role": "Основной",
+     "stack": "'Manrope Variable', Manrope, system-ui, sans-serif",
+     "token": "font-body",
+     "files": "manrope"
+    },
+    {
+     "family": "Jost Variable",
+     "role": "Заголовки",
+     "stack": "'Jost Variable', Jost, 'Manrope Variable', system-ui, sans-serif",
+     "token": "font-display",
+     "files": "jost"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#f5f8fc",
+     "resolved": "#f5f8fc",
+     "hex": "#f5f8fc",
+     "desc": "фон страницы",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#e8f1fa",
+     "resolved": "#e8f1fa",
+     "hex": "#e8f1fa",
+     "desc": "чередующийся светло-голубой фон («лёд»)",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "карточки",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "#081a35",
+     "resolved": "#081a35",
+     "hex": "#081a35",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text",
+     "value": "#15233b",
+     "resolved": "#15233b",
+     "hex": "#15233b",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "#5b6c83",
+     "resolved": "#5b6c83",
+     "hex": "#5b6c83",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "#66778f",
+     "resolved": "#66778f",
+     "hex": "#66778f",
+     "desc": "≥4.5:1 на --c-bg",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "#dce6f0",
+     "resolved": "#dce6f0",
+     "hex": "#dce6f0",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#052555",
+     "resolved": "#052555",
+     "hex": "#052555",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-bg-alt",
+     "value": "#0b3a7a",
+     "resolved": "#0b3a7a",
+     "hex": "#0b3a7a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#bcd9f5",
+     "resolved": "#bcd9f5",
+     "hex": "#bcd9f5",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(255, 255, 255, 0.14)",
+     "resolved": "rgba(255, 255, 255, 0.14)",
+     "hex": "#ffffff24",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#ff6b4a",
+     "resolved": "#ff6b4a",
+     "hex": "#ff6b4a",
+     "desc": "коралл: декор, акценты на тёмном",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#ec5232",
+     "resolved": "#ec5232",
+     "hex": "#ec5232",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#db3614",
+     "resolved": "#db3614",
+     "hex": "#db3614",
+     "desc": "фон кнопок и плашек: белый текст ≥4.5:1",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#b82b0d",
+     "resolved": "#b82b0d",
+     "hex": "#b82b0d",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#c22d0b",
+     "resolved": "#c22d0b",
+     "hex": "#c22d0b",
+     "desc": "бренд-цвет в тексте на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-secondary",
+     "value": "#1d6fb8",
+     "resolved": "#1d6fb8",
+     "hex": "#1d6fb8",
+     "desc": "«море»: ссылки, метки",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#ff6b4a",
+     "resolved": "#ff6b4a",
+     "hex": "#ff6b4a",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#c62828",
+     "resolved": "#c62828",
+     "hex": "#c62828",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#15233b",
+     "bgHex": "#f5f8fc",
+     "ratio": 14.76,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-text-muted",
+     "bg": "c-bg",
+     "fgHex": "#5b6c83",
+     "bgHex": "#f5f8fc",
+     "ratio": 5.03,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#ffffff",
+     "bgHex": "#db3614",
+     "ratio": 4.62,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand-ink",
+     "bg": "c-bg",
+     "fgHex": "#c22d0b",
+     "bgHex": "#f5f8fc",
+     "ratio": 5.37,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-secondary",
+     "bg": "c-bg",
+     "fgHex": "#1d6fb8",
+     "bgHex": "#f5f8fc",
+     "ratio": 4.91,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-text",
+     "bg": "c-inv-bg",
+     "fgHex": "#ffffff",
+     "bgHex": "#052555",
+     "ratio": 14.98,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-muted",
+     "bg": "c-inv-bg",
+     "fgHex": "#bcd9f5",
+     "bgHex": "#052555",
+     "ratio": 10.26,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(1.7rem, 1.3rem + 1.6vw, 2.6rem)",
+     "resolved": "clamp(1.7rem, 1.3rem + 1.6vw, 2.6rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(2.2rem, 1.2rem + 4vw, 4.2rem)",
+     "resolved": "clamp(2.2rem, 1.2rem + 4vw, 4.2rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1.12",
+     "resolved": "1.12",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "clamp(3.5rem, 8vw, 6.5rem)",
+     "resolved": "clamp(3.5rem, 8vw, 6.5rem)",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "10px",
+     "resolved": "10px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "16px",
+     "resolved": "16px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "24px",
+     "resolved": "24px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(5, 37, 85, 0.08)",
+     "resolved": "0 2px 8px rgba(5, 37, 85, 0.08)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 10px 30px -14px rgba(5, 37, 85, 0.28)",
+     "resolved": "0 10px 30px -14px rgba(5, 37, 85, 0.28)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 30px 60px -24px rgba(5, 37, 85, 0.4)",
+     "resolved": "0 30px 60px -24px rgba(5, 37, 85, 0.4)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1240px",
+     "resolved": "1240px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "76px",
+     "resolved": "76px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/tdkamchatka/tokens.css",
+    "ds": "ds/tdkamchatka/ds.css",
+    "md": "ds/tdkamchatka/DESIGN-SYSTEM.md",
+    "json": "ds/tdkamchatka/tokens.json",
+    "scope": "ds/tdkamchatka/scope.css"
+   },
+   "counts": {
+    "colors": 22,
+    "tokens": 65
+   }
+  },
+  {
+   "id": "fitnes-tochka",
+   "name": "Фитнес Точка",
+   "repo": "fitnes-tochka",
+   "url": "https://egorchet.github.io/fitnes-tochka/",
+   "stack": "Vue 3 + vite-ssg",
+   "theme": "Тёмный спортивный сайт со скошенными («клип-пат») кнопками и метками. Светлые секции (`.section--light`) — инверсная тема, красные (`.section--red`) — акцентные блоки.",
+   "brand": "Акцент — красный `--c-brand` (#fd002e). Белый текст на нём — 4.0:1, поэтому заливка кнопок и плашек — `--c-brand-strong` (#ea002a, 4.6:1). В тексте на светлом — `--c-brand-ink`.",
+   "buttons": [
+    [
+     ".btn",
+     "основная: скошенный правый край, заглавные, Oswald"
+    ],
+    [
+     ".btn--ghost",
+     "контурная"
+    ],
+    [
+     ".btn--sm",
+     "компактная"
+    ]
+   ],
+   "comps": [
+    [
+     ".mobile-bar",
+     "нижняя панель «Позвонить / Пробное занятие» на мобильных"
+    ],
+    [
+     ".card / .tile",
+     "карточки программ, залов"
+    ],
+    [
+     ".eyebrow",
+     "метка-плашка над заголовком (на тёмном — `--c-focus`, на светлом — `--c-brand-ink`)"
+    ],
+    [
+     ".section--light / --red",
+     "светлая и красная секции"
+    ],
+    [
+     ".ft-*",
+     "футер: контакты, соцсети, юридические ссылки (зона ≥44px)"
+    ],
+    [
+     ".crumbs",
+     "хлебные крошки"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Inter Variable",
+     "role": "Основной",
+     "stack": "'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+     "token": "font-body",
+     "files": "inter"
+    },
+    {
+     "family": "Oswald Variable",
+     "role": "Заголовки",
+     "stack": "'Oswald Variable', 'Arial Narrow', sans-serif",
+     "token": "font-display",
+     "files": "oswald"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#0a0a0c",
+     "resolved": "#0a0a0c",
+     "hex": "#0a0a0c",
+     "desc": "фон страницы (тёмный)",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#111115",
+     "resolved": "#111115",
+     "hex": "#111115",
+     "desc": "",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#16161b",
+     "resolved": "#16161b",
+     "hex": "#16161b",
+     "desc": "карточки",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface-2",
+     "value": "#1d1d24",
+     "resolved": "#1d1d24",
+     "hex": "#1d1d24",
+     "desc": "",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "var(--c-text)",
+     "resolved": "#f5f5f7",
+     "hex": "#f5f5f7",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text",
+     "value": "#f5f5f7",
+     "resolved": "#f5f5f7",
+     "hex": "#f5f5f7",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "#a3a3ad",
+     "resolved": "#a3a3ad",
+     "hex": "#a3a3ad",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "#8a8a95",
+     "resolved": "#8a8a95",
+     "hex": "#8a8a95",
+     "desc": "≥4.5:1 на --c-bg",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "rgba(255, 255, 255, 0.09)",
+     "resolved": "rgba(255, 255, 255, 0.09)",
+     "hex": "#ffffff17",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#f3f3f6",
+     "resolved": "#f3f3f6",
+     "hex": "#f3f3f6",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-surface",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#0e0e13",
+     "resolved": "#0e0e13",
+     "hex": "#0e0e13",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#5a5a66",
+     "resolved": "#5a5a66",
+     "hex": "#5a5a66",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(10, 10, 12, 0.1)",
+     "resolved": "rgba(10, 10, 12, 0.1)",
+     "hex": "#0a0a0c1a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#fd002e",
+     "resolved": "#fd002e",
+     "hex": "#fd002e",
+     "desc": "акцент: акценты, декор, текст на тёмном",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#ff4d5e",
+     "resolved": "#ff4d5e",
+     "hex": "#ff4d5e",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-soft",
+     "value": "rgba(253, 0, 46, 0.14)",
+     "resolved": "rgba(253, 0, 46, 0.14)",
+     "hex": "#fd002e24",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#ea002a",
+     "resolved": "#ea002a",
+     "hex": "#ea002a",
+     "desc": "фон кнопок и плашек: белый текст ≥4.5:1",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#c70023",
+     "resolved": "#c70023",
+     "hex": "#c70023",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#dd0028",
+     "resolved": "#dd0028",
+     "hex": "#dd0028",
+     "desc": "бренд-цвет в тексте на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#ff5a73",
+     "resolved": "#ff5a73",
+     "hex": "#ff5a73",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#ff8a98",
+     "resolved": "#ff8a98",
+     "hex": "#ff8a98",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#f5f5f7",
+     "bgHex": "#0a0a0c",
+     "ratio": 18.17,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-text-muted",
+     "bg": "c-bg",
+     "fgHex": "#a3a3ad",
+     "bgHex": "#0a0a0c",
+     "ratio": 7.91,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand",
+     "bg": "c-bg",
+     "fgHex": "#fd002e",
+     "bgHex": "#0a0a0c",
+     "ratio": 4.91,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#ffffff",
+     "bgHex": "#ea002a",
+     "ratio": 4.63,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-focus",
+     "bg": "c-bg",
+     "fgHex": "#ff5a73",
+     "bgHex": "#0a0a0c",
+     "ratio": 6.56,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-text",
+     "bg": "c-inv-bg",
+     "fgHex": "#0e0e13",
+     "bgHex": "#f3f3f6",
+     "ratio": 17.38,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-muted",
+     "bg": "c-inv-bg",
+     "fgHex": "#5a5a66",
+     "bgHex": "#f3f3f6",
+     "ratio": 6.14,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand-ink",
+     "bg": "c-inv-bg",
+     "fgHex": "#dd0028",
+     "bgHex": "#f3f3f6",
+     "ratio": 4.62,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(2rem, 1.2rem + 3vw, 3.6rem)",
+     "resolved": "clamp(2rem, 1.2rem + 3vw, 3.6rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(2.6rem, 1rem + 6vw, 6rem)",
+     "resolved": "clamp(2.6rem, 1rem + 6vw, 6rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1.05",
+     "resolved": "1.05",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "clamp(4rem, 9vw, 7.5rem)",
+     "resolved": "clamp(4rem, 9vw, 7.5rem)",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "14px",
+     "resolved": "14px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "22px",
+     "resolved": "22px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "28px",
+     "resolved": "28px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(0, 0, 0, 0.25)",
+     "resolved": "0 2px 8px rgba(0, 0, 0, 0.25)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 20px 44px -28px rgba(10, 10, 20, 0.55)",
+     "resolved": "0 20px 44px -28px rgba(10, 10, 20, 0.55)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 30px 60px -24px rgba(0, 0, 0, 0.7)",
+     "resolved": "0 30px 60px -24px rgba(0, 0, 0, 0.7)",
+     "desc": ""
+    },
+    {
+     "name": "sh-brand",
+     "value": "0 10px 30px -10px rgba(234, 0, 42, 0.7)",
+     "resolved": "0 10px 30px -10px rgba(234, 0, 42, 0.7)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1240px",
+     "resolved": "1240px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "clamp(1rem, 4vw, 2rem)",
+     "resolved": "clamp(1rem, 4vw, 2rem)",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "88px",
+     "resolved": "88px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/fitnes-tochka/tokens.css",
+    "ds": "ds/fitnes-tochka/ds.css",
+    "md": "ds/fitnes-tochka/DESIGN-SYSTEM.md",
+    "json": "ds/fitnes-tochka/tokens.json",
+    "scope": "ds/fitnes-tochka/scope.css"
+   },
+   "counts": {
+    "colors": 23,
+    "tokens": 67
+   }
+  },
+  {
+   "id": "lab-tk",
+   "name": "Тест Качества",
+   "repo": "lab-tk",
+   "url": "https://egorchet.github.io/lab-tk/",
+   "stack": "Vue 3 + vite-ssg",
+   "theme": "Светлый деловой сайт: белый фон, светло-голубой `--c-bg-alt`, тёмно-синие блоки CTA и подвал (инверсная тема).",
+   "brand": "Акцент — синий `--c-brand` (#0077b6), белый текст на нём 4.9:1 — отдельный «strong»-оттенок не нужен. Небесный `--c-secondary` — только декор и иконки (3.1:1, в тексте не использовать).",
+   "buttons": [
+    [
+     ".btn",
+     "основная (синяя)"
+    ],
+    [
+     ".btn--ghost",
+     "контурная"
+    ],
+    [
+     ".btn--sm",
+     "компактная"
+    ]
+   ],
+   "comps": [
+    [
+     ".scard / .sgrid",
+     "карточки услуг; на телефонах — компактный список «фото слева, текст справа»"
+    ],
+    [
+     ".ph__crumbs",
+     "хлебные крошки"
+    ],
+    [
+     ".hd__*",
+     "шапка и мобильное меню"
+    ],
+    [
+     ".lead",
+     "форма заявки"
+    ],
+    [
+     ".ft",
+     "подвал; ссылки с зоной нажатия ≥44px"
+    ],
+    [
+     ".cta",
+     "тёмно-синий блок призыва"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Manrope",
+     "role": "Основной + заголовки",
+     "stack": "Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif",
+     "token": "font-body",
+     "files": "manrope"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "фон страницы",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#f0f5fb",
+     "resolved": "#f0f5fb",
+     "hex": "#f0f5fb",
+     "desc": "чередующийся светло-голубой фон",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "карточки",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "#1c3b6a",
+     "resolved": "#1c3b6a",
+     "hex": "#1c3b6a",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text",
+     "value": "#3c3c3c",
+     "resolved": "#3c3c3c",
+     "hex": "#3c3c3c",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "#656565",
+     "resolved": "#656565",
+     "hex": "#656565",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "#6b6b6b",
+     "resolved": "#6b6b6b",
+     "hex": "#6b6b6b",
+     "desc": "≥4.5:1 на --c-bg-alt",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "#dfe7f1",
+     "resolved": "#dfe7f1",
+     "hex": "#dfe7f1",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#1c3b6a",
+     "resolved": "#1c3b6a",
+     "hex": "#1c3b6a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-bg-alt",
+     "value": "#12284a",
+     "resolved": "#12284a",
+     "hex": "#12284a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#cfe0f5",
+     "resolved": "#cfe0f5",
+     "hex": "#cfe0f5",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(255, 255, 255, 0.14)",
+     "resolved": "rgba(255, 255, 255, 0.14)",
+     "hex": "#ffffff24",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#0077b6",
+     "resolved": "#0077b6",
+     "hex": "#0077b6",
+     "desc": "синий: кнопки, ссылки",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#0b6fa8",
+     "resolved": "#0b6fa8",
+     "hex": "#0b6fa8",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#0077b6",
+     "resolved": "#0077b6",
+     "hex": "#0077b6",
+     "desc": "фон кнопок: белый текст ≥4.5:1",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#1c3b6a",
+     "resolved": "#1c3b6a",
+     "hex": "#1c3b6a",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#0b6fa8",
+     "resolved": "#0b6fa8",
+     "hex": "#0b6fa8",
+     "desc": "бренд-цвет в тексте на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-secondary",
+     "value": "#009ae5",
+     "resolved": "#009ae5",
+     "hex": "#009ae5",
+     "desc": "небесный: только декор и иконки, не текст",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#009ae5",
+     "resolved": "#009ae5",
+     "hex": "#009ae5",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#c62828",
+     "resolved": "#c62828",
+     "hex": "#c62828",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#3c3c3c",
+     "bgHex": "#ffffff",
+     "ratio": 11.03,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-text-muted",
+     "bg": "c-bg-alt",
+     "fgHex": "#656565",
+     "bgHex": "#f0f5fb",
+     "ratio": 5.32,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-heading",
+     "bg": "c-bg",
+     "fgHex": "#1c3b6a",
+     "bgHex": "#ffffff",
+     "ratio": 11.15,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#ffffff",
+     "bgHex": "#0077b6",
+     "ratio": 4.87,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand-ink",
+     "bg": "c-bg",
+     "fgHex": "#0b6fa8",
+     "bgHex": "#ffffff",
+     "ratio": 5.45,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-muted",
+     "bg": "c-inv-bg",
+     "fgHex": "#cfe0f5",
+     "bgHex": "#1c3b6a",
+     "ratio": 8.3,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem)",
+     "resolved": "clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(1.75rem, 1rem + 3vw, 3.25rem)",
+     "resolved": "clamp(1.75rem, 1rem + 3vw, 3.25rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1.12",
+     "resolved": "1.12",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "3.5rem",
+     "resolved": "3.5rem",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "12px",
+     "resolved": "12px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "16px",
+     "resolved": "16px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "24px",
+     "resolved": "24px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(5, 37, 85, 0.08)",
+     "resolved": "0 2px 8px rgba(5, 37, 85, 0.08)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 10px 30px rgba(28, 59, 106, 0.1)",
+     "resolved": "0 10px 30px rgba(28, 59, 106, 0.1)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 30px 60px -24px rgba(5, 37, 85, 0.4)",
+     "resolved": "0 30px 60px -24px rgba(5, 37, 85, 0.4)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1180px",
+     "resolved": "1180px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "72px",
+     "resolved": "72px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/lab-tk/tokens.css",
+    "ds": "ds/lab-tk/ds.css",
+    "md": "ds/lab-tk/DESIGN-SYSTEM.md",
+    "json": "ds/lab-tk/tokens.json",
+    "scope": "ds/lab-tk/scope.css"
+   },
+   "counts": {
+    "colors": 22,
+    "tokens": 65
+   }
+  },
+  {
+   "id": "redgold",
+   "name": "Красное Золото",
+   "repo": "redgold",
+   "url": "https://egorchet.github.io/redgold/",
+   "stack": "Astro (статика) + vanilla JS",
+   "theme": "Тёмный премиальный сайт, золотой акцент. Белые блоки с товарами на «волнистом» фоне — инверсная тема `--c-inv-*` (`.bcards`).",
+   "brand": "Акцент — золото `--c-brand`. Кнопка — золото с ТЁМНЫМ текстом (`--c-on-brand` = #1a1a1a), не белым. В тексте на светлом — `--c-brand-ink`.",
+   "buttons": [
+    [
+     ".btn",
+     "основная (золото, тёмный текст)"
+    ],
+    [
+     ".btn.ghost",
+     "контурная на тёмном"
+    ],
+    [
+     ".btn.sm",
+     "компактная"
+    ]
+   ],
+   "comps": [
+    [
+     ".bpane / .bhero / .bcards",
+     "блок бренда: чёрный полноэкранный герой + белая зона с товарами"
+    ],
+    [
+     ".card",
+     "карточка товара (открывает модальное окно `#pm`)"
+    ],
+    [
+     "#pm / .pm-*",
+     "модальное окно товара; на телефоне — полноэкранный лист с липкой панелью действий"
+    ],
+    [
+     ".steps / .flip",
+     "этапы пути: на телефоне горизонтальная прокрутка"
+    ],
+    [
+     ".nav",
+     "шапка, мобильное меню с контактами"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Manrope",
+     "role": "Основной + заголовки",
+     "stack": "Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif",
+     "token": "font-body",
+     "files": "manrope"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#1f1f1f",
+     "resolved": "#1f1f1f",
+     "hex": "#1f1f1f",
+     "desc": "фон страницы (тёмный)",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#292929",
+     "resolved": "#292929",
+     "hex": "#292929",
+     "desc": "чередующийся фон секций",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#333333",
+     "resolved": "#333333",
+     "hex": "#333333",
+     "desc": "карточки",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "var(--c-text)",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "rgba(255, 255, 255, 0.74)",
+     "resolved": "rgba(255, 255, 255, 0.74)",
+     "hex": "#ffffffbd",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "rgba(255, 255, 255, 0.6)",
+     "resolved": "rgba(255, 255, 255, 0.6)",
+     "hex": "#ffffff99",
+     "desc": "≥4.5:1 на --c-bg-alt",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "rgba(201, 163, 107, 0.28)",
+     "resolved": "rgba(201, 163, 107, 0.28)",
+     "hex": "#c9a36b47",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#1a1612",
+     "resolved": "#1a1612",
+     "hex": "#1a1612",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#6f5524",
+     "resolved": "#6f5524",
+     "hex": "#6f5524",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(201, 163, 107, 0.28)",
+     "resolved": "rgba(201, 163, 107, 0.28)",
+     "hex": "#c9a36b47",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#c9a36b",
+     "resolved": "#c9a36b",
+     "hex": "#c9a36b",
+     "desc": "золото",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#e2c18c",
+     "resolved": "#e2c18c",
+     "hex": "#e2c18c",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#c9a36b",
+     "resolved": "#c9a36b",
+     "hex": "#c9a36b",
+     "desc": "фон кнопок: тёмный текст ≥4.5:1 (у золота — не белый!)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#e2c18c",
+     "resolved": "#e2c18c",
+     "hex": "#e2c18c",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#1a1a1a",
+     "resolved": "#1a1a1a",
+     "hex": "#1a1a1a",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#8a6a2f",
+     "resolved": "#8a6a2f",
+     "hex": "#8a6a2f",
+     "desc": "золото в тексте на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#e2c18c",
+     "resolved": "#e2c18c",
+     "hex": "#e2c18c",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#ff8a7a",
+     "resolved": "#ff8a7a",
+     "hex": "#ff8a7a",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#ffffff",
+     "bgHex": "#1f1f1f",
+     "ratio": 16.48,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand",
+     "bg": "c-bg",
+     "fgHex": "#c9a36b",
+     "bgHex": "#1f1f1f",
+     "ratio": 7.01,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#1a1a1a",
+     "bgHex": "#c9a36b",
+     "ratio": 7.4,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand",
+     "bg": "c-bg-alt",
+     "fgHex": "#c9a36b",
+     "bgHex": "#292929",
+     "ratio": 6.19,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-text",
+     "bg": "c-inv-bg",
+     "fgHex": "#1a1612",
+     "bgHex": "#ffffff",
+     "ratio": 17.99,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-muted",
+     "bg": "c-inv-bg",
+     "fgHex": "#6f5524",
+     "bgHex": "#ffffff",
+     "ratio": 7.0,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand-ink",
+     "bg": "c-inv-bg",
+     "fgHex": "#8a6a2f",
+     "bgHex": "#ffffff",
+     "ratio": 5.02,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(2rem, 1rem + 3.4vw, 3.75rem)",
+     "resolved": "clamp(2rem, 1rem + 3.4vw, 3.75rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(2.4rem, 1rem + 5vw, 5rem)",
+     "resolved": "clamp(2.4rem, 1rem + 5vw, 5rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1.05",
+     "resolved": "1.05",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "clamp(4rem, 10vw, 8.125rem)",
+     "resolved": "clamp(4rem, 10vw, 8.125rem)",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "12px",
+     "resolved": "12px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "20px",
+     "resolved": "20px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "28px",
+     "resolved": "28px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(0, 0, 0, 0.25)",
+     "resolved": "0 2px 8px rgba(0, 0, 0, 0.25)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 12px 30px rgba(201, 163, 107, 0.25)",
+     "resolved": "0 12px 30px rgba(201, 163, 107, 0.25)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 30px 60px -24px rgba(0, 0, 0, 0.7)",
+     "resolved": "0 30px 60px -24px rgba(0, 0, 0, 0.7)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1240px",
+     "resolved": "1240px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "clamp(1.125rem, 4.5vw, 2.5rem)",
+     "resolved": "clamp(1.125rem, 4.5vw, 2.5rem)",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "70px",
+     "resolved": "70px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/redgold/tokens.css",
+    "ds": "ds/redgold/ds.css",
+    "md": "ds/redgold/DESIGN-SYSTEM.md",
+    "json": "ds/redgold/tokens.json",
+    "scope": "ds/redgold/scope.css"
+   },
+   "counts": {
+    "colors": 20,
+    "tokens": 63
+   }
+  },
+  {
+   "id": "hub",
+   "name": "Хаб «Сайты Егора»",
+   "repo": "site-benchmarks",
+   "url": "https://egorchet.github.io/site-benchmarks/",
+   "stack": "Статика: HTML + vanilla JS",
+   "theme": "Тёмный интерфейс-витрина: тёмные поверхности по умолчанию, светлая инверсная тема `--c-inv-*` для вставок. Хаб построен на том же словаре токенов, что и пять сайтов.",
+   "brand": "Акцент — холодный синий `--c-brand` (#7c9cff) для ссылок и активных состояний. Заливка кнопок и плашек с белым текстом — `--c-brand-strong` (#3667ff, 4.6:1). Цвета статуса: `--c-success` (стало лучше), `--c-danger` (было плохо).",
+   "buttons": [
+    [
+     ".btn",
+     "основная (заливка `--c-brand-strong`, белый текст)"
+    ],
+    [
+     ".btn.lite",
+     "контурная на тёмном"
+    ],
+    [
+     ".btn.sm",
+     "компактная; на тач-устройствах зона нажатия всё равно 44px"
+    ]
+   ],
+   "comps": [
+    [
+     ".wcard",
+     "карточка направления работ"
+    ],
+    [
+     ".site",
+     "блок сайта «было → стало» с акцентом бренда `--sc`"
+    ],
+    [
+     ".dscard",
+     "карточка дизайн-системы"
+    ],
+    [
+     ".cmp",
+     "слайдер сравнения «было / стало»"
+    ],
+    [
+     ".modal / .dsm",
+     "полноэкранные окна: просмотр страницы и дизайн-системы"
+    ]
+   ],
+   "fonts": [
+    {
+     "family": "Manrope",
+     "role": "Основной + заголовки",
+     "stack": "Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+     "token": "font-body",
+     "files": "manrope"
+    }
+   ],
+   "colors": [
+    {
+     "name": "c-bg",
+     "value": "#0a0c10",
+     "resolved": "#0a0c10",
+     "hex": "#0a0c10",
+     "desc": "фон страницы",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-bg-alt",
+     "value": "#0e1117",
+     "resolved": "#0e1117",
+     "hex": "#0e1117",
+     "desc": "чередующийся фон секций",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface",
+     "value": "#12151c",
+     "resolved": "#12151c",
+     "hex": "#12151c",
+     "desc": "карточки",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-surface-2",
+     "value": "#181c25",
+     "resolved": "#181c25",
+     "hex": "#181c25",
+     "desc": "приподнятые элементы, чипы",
+     "group": "Поверхности"
+    },
+    {
+     "name": "c-heading",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text",
+     "value": "#eef1f6",
+     "resolved": "#eef1f6",
+     "hex": "#eef1f6",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-muted",
+     "value": "#97a0b1",
+     "resolved": "#97a0b1",
+     "hex": "#97a0b1",
+     "desc": "",
+     "group": "Текст"
+    },
+    {
+     "name": "c-text-subtle",
+     "value": "#8a93a5",
+     "resolved": "#8a93a5",
+     "hex": "#8a93a5",
+     "desc": "≥4.5:1 на --c-surface-2",
+     "group": "Текст"
+    },
+    {
+     "name": "c-line",
+     "value": "rgba(255, 255, 255, 0.09)",
+     "resolved": "rgba(255, 255, 255, 0.09)",
+     "hex": "#ffffff17",
+     "desc": "",
+     "group": "Линии"
+    },
+    {
+     "name": "c-inv-bg",
+     "value": "#f4f6fa",
+     "resolved": "#f4f6fa",
+     "hex": "#f4f6fa",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-text",
+     "value": "#0a0c10",
+     "resolved": "#0a0c10",
+     "hex": "#0a0c10",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-muted",
+     "value": "#4a5365",
+     "resolved": "#4a5365",
+     "hex": "#4a5365",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-inv-line",
+     "value": "rgba(10, 12, 16, 0.1)",
+     "resolved": "rgba(10, 12, 16, 0.1)",
+     "hex": "#0a0c101a",
+     "desc": "",
+     "group": "Инверсная тема"
+    },
+    {
+     "name": "c-brand",
+     "value": "#7c9cff",
+     "resolved": "#7c9cff",
+     "hex": "#7c9cff",
+     "desc": "акцент: ссылки, активные элементы, акценты на тёмном",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-hover",
+     "value": "#9db4ff",
+     "resolved": "#9db4ff",
+     "hex": "#9db4ff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong",
+     "value": "#3667ff",
+     "resolved": "#3667ff",
+     "hex": "#3667ff",
+     "desc": "фон кнопок и плашек: белый текст ≥4.5:1",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-strong-hover",
+     "value": "#2b54d6",
+     "resolved": "#2b54d6",
+     "hex": "#2b54d6",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-on-brand",
+     "value": "#ffffff",
+     "resolved": "#ffffff",
+     "hex": "#ffffff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-brand-ink",
+     "value": "#2b5fff",
+     "resolved": "#2b5fff",
+     "hex": "#2b5fff",
+     "desc": "бренд-цвет в тексте на светлом фоне (≥4.5:1)",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-success",
+     "value": "#35d07f",
+     "resolved": "#35d07f",
+     "hex": "#35d07f",
+     "desc": "«стало лучше»",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-warning",
+     "value": "#ffb648",
+     "resolved": "#ffb648",
+     "hex": "#ffb648",
+     "desc": "",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-danger",
+     "value": "#ff5d5d",
+     "resolved": "#ff5d5d",
+     "hex": "#ff5d5d",
+     "desc": "«было плохо»",
+     "group": "Бренд и состояния"
+    },
+    {
+     "name": "c-focus",
+     "value": "#9db4ff",
+     "resolved": "#9db4ff",
+     "hex": "#9db4ff",
+     "desc": "",
+     "group": "Бренд и состояния"
+    }
+   ],
+   "pairs": [
+    {
+     "fg": "c-text",
+     "bg": "c-bg",
+     "fgHex": "#eef1f6",
+     "bgHex": "#0a0c10",
+     "ratio": 17.29,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-text-muted",
+     "bg": "c-bg",
+     "fgHex": "#97a0b1",
+     "bgHex": "#0a0c10",
+     "ratio": 7.44,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-text-subtle",
+     "bg": "c-surface-2",
+     "fgHex": "#8a93a5",
+     "bgHex": "#181c25",
+     "ratio": 5.52,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-on-brand",
+     "bg": "c-brand-strong",
+     "fgHex": "#ffffff",
+     "bgHex": "#3667ff",
+     "ratio": 4.62,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-brand",
+     "bg": "c-surface",
+     "fgHex": "#7c9cff",
+     "bgHex": "#12151c",
+     "ratio": 7.01,
+     "aa": true,
+     "aaLarge": true
+    },
+    {
+     "fg": "c-inv-text",
+     "bg": "c-inv-bg",
+     "fgHex": "#0a0c10",
+     "bgHex": "#f4f6fa",
+     "ratio": 18.09,
+     "aa": true,
+     "aaLarge": true
+    }
+   ],
+   "type": [
+    {
+     "name": "fs-2xs",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": "12px — минимум для любого текста"
+    },
+    {
+     "name": "fs-xs",
+     "value": "0.8125rem",
+     "resolved": "0.8125rem",
+     "desc": "13px — метки, подписи"
+    },
+    {
+     "name": "fs-sm",
+     "value": "0.875rem",
+     "resolved": "0.875rem",
+     "desc": "14px — вторичный текст"
+    },
+    {
+     "name": "fs-base",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": "16px — основной"
+    },
+    {
+     "name": "fs-md",
+     "value": "1.125rem",
+     "resolved": "1.125rem",
+     "desc": "18px — лид"
+    },
+    {
+     "name": "fs-lg",
+     "value": "1.375rem",
+     "resolved": "1.375rem",
+     "desc": ""
+    },
+    {
+     "name": "fs-xl",
+     "value": "clamp(1.75rem, 1.2rem + 2.4vw, 3rem)",
+     "resolved": "clamp(1.75rem, 1.2rem + 2.4vw, 3rem)",
+     "desc": "h2"
+    },
+    {
+     "name": "fs-2xl",
+     "value": "clamp(2.5rem, 1rem + 6.4vw, 5.75rem)",
+     "resolved": "clamp(2.5rem, 1rem + 6.4vw, 5.75rem)",
+     "desc": "h1"
+    },
+    {
+     "name": "lh-tight",
+     "value": "1",
+     "resolved": "1",
+     "desc": ""
+    },
+    {
+     "name": "lh-body",
+     "value": "1.6",
+     "resolved": "1.6",
+     "desc": ""
+    }
+   ],
+   "space": [
+    {
+     "name": "sp-1",
+     "value": "0.25rem",
+     "resolved": "0.25rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-2",
+     "value": "0.5rem",
+     "resolved": "0.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-3",
+     "value": "0.75rem",
+     "resolved": "0.75rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-4",
+     "value": "1rem",
+     "resolved": "1rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-5",
+     "value": "1.5rem",
+     "resolved": "1.5rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-6",
+     "value": "2rem",
+     "resolved": "2rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-7",
+     "value": "3rem",
+     "resolved": "3rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-8",
+     "value": "4rem",
+     "resolved": "4rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-9",
+     "value": "6rem",
+     "resolved": "6rem",
+     "desc": ""
+    },
+    {
+     "name": "sp-10",
+     "value": "8rem",
+     "resolved": "8rem",
+     "desc": ""
+    },
+    {
+     "name": "section-y",
+     "value": "clamp(4rem, 9vw, 7rem)",
+     "resolved": "clamp(4rem, 9vw, 7rem)",
+     "desc": ""
+    }
+   ],
+   "radius": [
+    {
+     "name": "r-sm",
+     "value": "12px",
+     "resolved": "12px",
+     "desc": ""
+    },
+    {
+     "name": "r-md",
+     "value": "18px",
+     "resolved": "18px",
+     "desc": ""
+    },
+    {
+     "name": "r-lg",
+     "value": "28px",
+     "resolved": "28px",
+     "desc": ""
+    },
+    {
+     "name": "r-pill",
+     "value": "999px",
+     "resolved": "999px",
+     "desc": ""
+    }
+   ],
+   "shadow": [
+    {
+     "name": "sh-1",
+     "value": "0 2px 8px rgba(0, 0, 0, 0.3)",
+     "resolved": "0 2px 8px rgba(0, 0, 0, 0.3)",
+     "desc": ""
+    },
+    {
+     "name": "sh-2",
+     "value": "0 14px 40px -18px rgba(0, 0, 0, 0.6)",
+     "resolved": "0 14px 40px -18px rgba(0, 0, 0, 0.6)",
+     "desc": ""
+    },
+    {
+     "name": "sh-3",
+     "value": "0 40px 80px -30px rgba(0, 0, 0, 0.75)",
+     "resolved": "0 40px 80px -30px rgba(0, 0, 0, 0.75)",
+     "desc": ""
+    }
+   ],
+   "motion": [
+    {
+     "name": "ease",
+     "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "resolved": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "desc": ""
+    },
+    {
+     "name": "dur-fast",
+     "value": "0.15s",
+     "resolved": "0.15s",
+     "desc": ""
+    },
+    {
+     "name": "dur",
+     "value": "0.3s",
+     "resolved": "0.3s",
+     "desc": ""
+    },
+    {
+     "name": "dur-slow",
+     "value": "0.6s",
+     "resolved": "0.6s",
+     "desc": ""
+    }
+   ],
+   "layout": [
+    {
+     "name": "container",
+     "value": "1180px",
+     "resolved": "1180px",
+     "desc": ""
+    },
+    {
+     "name": "gutter",
+     "value": "clamp(1rem, 4vw, 2rem)",
+     "resolved": "clamp(1rem, 4vw, 2rem)",
+     "desc": ""
+    },
+    {
+     "name": "header-h",
+     "value": "60px",
+     "resolved": "60px",
+     "desc": ""
+    },
+    {
+     "name": "tap",
+     "value": "44px",
+     "resolved": "44px",
+     "desc": "минимальная зона нажатия"
+    },
+    {
+     "name": "z-sticky",
+     "value": "30",
+     "resolved": "30",
+     "desc": ""
+    },
+    {
+     "name": "z-float",
+     "value": "40",
+     "resolved": "40",
+     "desc": ""
+    },
+    {
+     "name": "z-header",
+     "value": "50",
+     "resolved": "50",
+     "desc": ""
+    },
+    {
+     "name": "z-overlay",
+     "value": "60",
+     "resolved": "60",
+     "desc": ""
+    },
+    {
+     "name": "z-modal",
+     "value": "100",
+     "resolved": "100",
+     "desc": ""
+    }
+   ],
+   "files": {
+    "tokens": "ds/hub/tokens.css",
+    "ds": "ds/hub/ds.css",
+    "md": "ds/hub/DESIGN-SYSTEM.md",
+    "json": "ds/hub/tokens.json",
+    "scope": "ds/hub/scope.css"
+   },
+   "counts": {
+    "colors": 23,
+    "tokens": 66
+   }
+  }
+ ]
+}
