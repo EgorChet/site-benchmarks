@@ -14,7 +14,7 @@
   $('#lead').textContent = D.lead
   $('#method').textContent = D.method
   // top nav
-  $('#nav').innerHTML = D.sites.map((s) => `<a href="#${s.id}">${s.name}</a>`).join('') + (D.solo?.length ? '<a href="#solo">Без сравнения</a>' : '')
+  $('#nav').innerHTML = '<a href="#viewer">Сайты</a>' + D.sites.map((s) => `<a href="#${s.id}">${s.name}</a>`).join('') + (D.solo?.length ? '<a href="#solo">Без сравнения</a>' : '')
 
   const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length
   function kpis() {
@@ -70,9 +70,33 @@
           <table class="m"><tr><th></th><th>Новая</th></tr>${['fcp', 'lcp', 'tbt', 'cls', 'bytes', 'reqs'].map((k) => `<tr><td>${FM[k][0]}<small>${FM[k][1]}</small></td><td class="n">${FM[k][2](s.metrics[dev][k])}</td></tr>`).join('')}</table></div></div>
       <ul class="list good">${s.gains.map((i) => `<li><i>✓</i><div>${i.t}${i.e ? `<span>${i.e}</span>` : ''}</div></li>`).join('')}</ul></div>`
   }
+  // ---- viewer hub ----
+  const ALL = [...D.sites, ...(D.solo || [])]
+  const HUB = [...ALL, { id: 'egorchet', name: 'Страница Егора', domain: 'egorchet.github.io', descr: 'Личная страница: проекты, кейсы с цифрами «до и после», стек.', newUrl: 'https://egorchet.github.io/' }]
+  let cur = (location.hash.match(/view=([\w-]+)/) || [])[1] || HUB[0].id
+  function viewer() {
+    $('#vtabs').innerHTML = HUB.map((s) => `<button data-v="${s.id}" class="${s.id === cur ? 'on' : ''}">${s.name}</button>`).join('')
+    document.querySelectorAll('#vtabs button').forEach((b) => (b.onclick = () => openView(b.dataset.v, false)))
+    drawView()
+  }
+  function drawView() {
+    const s = HUB.find((x) => x.id === cur) || HUB[0]
+    const g = s.scores && s.scores[dev]
+    const sc = g ? CATS.map(([k, n]) => `<span class="vchip">${n}<b style="color:${col(g.new ? g.new[k] : g[k])}">${g.new ? g.new[k] : g[k]}</b></span>`).join('') : ''
+    $('#vmeta').innerHTML = `<div><h3>${s.name}</h3><p>${s.descr}</p></div><div class="vs">${sc}<a class="vopen" href="${s.newUrl}" target="_blank" rel="noopener">отдельной вкладкой ↗</a></div>`
+    const st = $('#vstage'); st.className = 'vstage ' + dev
+    st.innerHTML = `<iframe src="${s.newUrl}" title="${s.name}" loading="lazy" allow="autoplay; fullscreen"></iframe>`
+  }
+  function openView(id, scroll = true) {
+    cur = id; history.replaceState(null, '', '#view=' + id)
+    document.querySelectorAll('#vtabs button').forEach((b) => b.classList.toggle('on', b.dataset.v === id))
+    drawView()
+    if (scroll) $('#viewer').scrollIntoView({ behavior: 'smooth' })
+  }
   function render() {
-    kpis()
+    kpis(); viewer()
     $('#sites').innerHTML = D.sites.map(siteHTML).join('') + (D.solo?.length ? `<section class="site" id="solo"><div class="wrap"><h2 class="solo-h">Пока сравнивать не с чем</h2><p class="solo-p">Для этих сайтов старой версии сейчас нет в открытом доступе, поэтому показана только новая.</p>${D.solo.map(soloHTML).join('')}</div></section>` : '')
+    document.querySelectorAll('a.btn.new').forEach((a) => { const s = HUB.find((x) => x.newUrl === a.getAttribute('href')); if (s) { a.textContent = 'Смотреть сайт здесь ↑'; a.removeAttribute('target'); a.onclick = (e) => { e.preventDefault(); openView(s.id) } } })
     document.querySelectorAll('[data-solo]').forEach((b) => (b.onclick = () => openSolo(b.dataset.solo)))
     document.querySelectorAll('.cmp').forEach(initCmp)
     document.querySelectorAll('[data-full]').forEach((b) => (b.onclick = () => openFull(b.dataset.full)))
