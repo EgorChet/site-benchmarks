@@ -1,7 +1,7 @@
 (async () => {
   const D = await (await fetch('data.json')).json()
   const $ = (s, r = document) => r.querySelector(s)
-  let dev = matchMedia('(max-width:700px)').matches ? 'mobile' : 'desktop'
+  let dev = 'mobile'
   const CATS = [['perf', 'Скорость'], ['a11y', 'Доступность'], ['bp', 'Практики'], ['seo', 'SEO']]
   const col = (v) => (v >= 90 ? 'var(--good)' : v >= 50 ? 'var(--warn)' : 'var(--bad)')
   const sec = (ms) => (ms / 1000).toFixed(1).replace('.', ',') + ' с'
@@ -116,15 +116,15 @@
     const s = D.sites.find((x) => x.id === id)
     $('#mtitle').textContent = `${s.name} · ${dev === 'mobile' ? 'телефон' : 'компьютер'} · слева было, справа стало`
     $('#msc').innerHTML = `<div class="col"><img src="${shot(s, 'old', dev, 'full')}" alt=""></div><div class="col"><img src="${shot(s, 'new', dev, 'full')}" alt=""></div>`
-    $('#modal').classList.add('on'); document.body.style.overflow = 'hidden'
+    $('#modal').classList.add('on'); document.body.classList.add('modal-on'); document.body.style.overflow = 'hidden'
   }
   function openSolo(id) {
     const s = D.solo.find((x) => x.id === id)
     $('#mtitle').textContent = `${s.name} · ${dev === 'mobile' ? 'телефон' : 'компьютер'} · новая версия`
     $('#msc').innerHTML = `<div class="col"><img src="${shot(s, 'new', dev, 'full')}" alt=""></div>`
-    $('#modal').classList.add('on'); document.body.style.overflow = 'hidden'
+    $('#modal').classList.add('on'); document.body.classList.add('modal-on'); document.body.style.overflow = 'hidden'
   }
-  $('#mclose').onclick = () => { $('#modal').classList.remove('on'); document.body.style.overflow = '' }
+  $('#mclose').onclick = () => { $('#modal').classList.remove('on'); document.body.classList.remove('modal-on'); document.body.style.overflow = '' }
   addEventListener('keydown', (e) => e.key === 'Escape' && $('#mclose').click())
   document.querySelectorAll('#dev button').forEach((b) => (b.onclick = () => { dev = b.dataset.d; document.querySelectorAll('#dev button').forEach((x) => x.classList.toggle('on', x === b)); render() }))
   document.querySelectorAll('#dev button').forEach((x) => x.classList.toggle('on', x.dataset.d === dev))
