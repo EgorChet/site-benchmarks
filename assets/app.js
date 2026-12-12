@@ -213,7 +213,7 @@
     const ROWS = [['Цвета', [['c-bg', 'Фон'], ['c-text', 'Текст'], ['c-brand', 'Акцент'], ['c-brand-strong', 'Заливка кнопок'], ['c-on-brand', 'Текст на кнопке'], ['c-brand-ink', 'Акцент в тексте на светлом']]],
       ['Шрифты и форма', [['font-body', 'Основной шрифт'], ['font-display', 'Шрифт заголовков'], ['r-md', 'Радиус карточек'], ['container', 'Ширина контента']]],
       ['Общий стандарт', [['tap', 'Зона нажатия'], ['fs-2xs', 'Минимальный текст'], ['fs-base', 'Основной текст'], ['sp-4', 'Базовый отступ'], ['dur', 'Длительность'], ['ease', 'Кривая'], ['z-modal', 'Слой окон']]]]
-    let h = `<table class="mx"><thead><tr><th>Токен</th>${DS.sites.map((s) => `<th>${esc(s.name.replace('Хаб «Сайты Егора»', 'Хаб'))}</th>`).join('')}</tr></thead><tbody>`
+    let h = `<table class="mx"><thead><tr><th>Токен</th>${DS.sites.map((s) => `<th>${esc(s.name.replace('Портфолио сайтов', 'Портфолио'))}</th>`).join('')}</tr></thead><tbody>`
     for (const [g, rows] of ROWS) {
       h += `<tr><td colspan="${DS.sites.length + 1}" style="background:var(--c-surface-2);font-size:var(--fs-2xs);letter-spacing:.12em;text-transform:uppercase;color:var(--c-text-muted);font-weight:800;position:static">${g}</td></tr>`
       for (const [n, label] of rows) {

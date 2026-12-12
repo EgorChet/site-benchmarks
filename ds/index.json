@@ -1364,9 +1364,9 @@
     },
     {
      "name": "c-brand-ink",
-     "value": "#dd0028",
-     "resolved": "#dd0028",
-     "hex": "#dd0028",
+     "value": "#c40023",
+     "resolved": "#c40023",
+     "hex": "#c40023",
      "desc": "бренд-цвет в тексте на светлом фоне (≥4.5:1)",
      "group": "Бренд и состояния"
     },
@@ -1454,9 +1454,9 @@
     {
      "fg": "c-brand-ink",
      "bg": "c-inv-bg",
-     "fgHex": "#dd0028",
+     "fgHex": "#c40023",
      "bgHex": "#f3f3f6",
-     "ratio": 4.62,
+     "ratio": 5.62,
      "aa": true,
      "aaLarge": true
     }
@@ -2850,7 +2850,7 @@
   },
   {
    "id": "hub",
-   "name": "Хаб «Сайты Егора»",
+   "name": "Портфолио сайтов",
    "repo": "site-benchmarks",
    "url": "https://egorchet.github.io/site-benchmarks/",
    "stack": "Статика: HTML + vanilla JS",

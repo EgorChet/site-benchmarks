@@ -395,7 +395,7 @@
   ]
  },
  "hub": {
-  "name": "Хаб «Сайты Егора»",
+  "name": "Портфолио сайтов",
   "repo": "site-benchmarks",
   "srcdir": "/home/user/site-benchmarks",
   "url": "https://egorchet.github.io/site-benchmarks/",
